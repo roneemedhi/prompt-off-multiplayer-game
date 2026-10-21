@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-midnight text-white font-body antialiased;
+  }
+  ::selection {
+    @apply bg-neon-purple text-white;
+  }
+  input, textarea, button {
+    @apply font-body;
+  }
+}
+
+@layer components {
+  .btn-brutal {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border-[3px] border-black bg-neon-purple px-5 py-3 font-bold tracking-wide text-white transition-all duration-150 shadow-brutal cursor-pointer select-none;
+  }
+  .btn-brutal:hover:not(:disabled) {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 0 #000;
+  }
+  .btn-brutal:active:not(:disabled) {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 0 #000;
+  }
+  .btn-brutal:disabled {
+    @apply opacity-40 cursor-not-allowed shadow-brutal-sm;
+  }
+  .card-brutal {
+    @apply rounded-xl border-[3px] border-black bg-midnight-card shadow-brutal;
+  }
+  .card-brutal-neon {
+    @apply rounded-xl border-[3px] border-neon-purple bg-midnight-card shadow-brutal-neon;
+  }
+  .input-brutal {
+    @apply w-full rounded-lg border-[3px] border-black bg-midnight-light px-4 py-3 font-semibold text-white placeholder:text-white/30 outline-none transition-all focus:border-neon-purple focus:shadow-brutal-neon;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border-2 border-black px-3 py-1 text-xs font-bold uppercase tracking-wider;
+  }
+}
+
+@layer utilities {
+  .cyber-grid {
+    background-image:
+      linear-gradient(rgba(139, 92, 246, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(139, 92, 246, 0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .cyber-grid-animated {
+    background-image:
+      linear-gradient(rgba(139, 92, 246, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(139, 92, 246, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px;
+    animation: gridScroll 4s linear infinite;
+  }
+  .text-glow {
+    text-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+  }
+  .text-glow-cyan {
+    text-shadow: 0 0 20px rgba(6, 230, 207, 0.6);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
