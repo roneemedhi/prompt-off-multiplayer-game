@@ -2,7 +2,8 @@
 
 > **Real-time multiplayer AI prompt battle and party game web application.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://multiplayer-game-ed4h.bolt.host)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **Prompt Off** is an interactive, real-time multiplayer browser game where players compete head-to-head crafting creative prompts under time pressure—designed to explore viral social loops, instant onboarding, and real-time competitive retention mechanics.
