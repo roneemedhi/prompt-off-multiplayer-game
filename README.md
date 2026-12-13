@@ -1,18 +1,23 @@
-# Prompt Off — The Real-Time Multiplayer Party Game
+# Prompt-Off Multiplayer Game
 
-> **Real-time multiplayer AI prompt battle and party game web application.**
+> Real-time multiplayer party game where players compete with creative AI prompts.
 
 🚀 **Live Interactive Demo:** [Launch App](https://multiplayer-game-ed4h.bolt.host)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
+---
+
 ## Overview
-**Prompt Off** is an interactive, real-time multiplayer browser game where players compete head-to-head crafting creative prompts under time pressure—designed to explore viral social loops, instant onboarding, and real-time competitive retention mechanics.
+
+**Prompt-Off Multiplayer Game** is an interactive web application designed to support the workflow described above.
 
 ## Key Capabilities
-- **Low-Friction Party Lobbies:** Instant room creation and zero-install browser gameplay for groups.
-- **Timed Creative Prompt Rounds:** High-tension competitive scoring and crowd-judging mechanics.
-- **Engagement & Retention Loop Design:** Built to test social sharing triggers and replayability.
+
+- **Focused Workflow:** Create or join a multiplayer game session.
+- **Useful Decisions:** Compete with creative prompts in real time.
+- **Practical Outcomes:** Share a lightweight party-game experience with friends.
 
 ## Tech Stack
-- **Frontend:** TypeScript, React, Tailwind CSS
-- **Architecture:** Rapid AI-native 0→1 prototype built by **Ronee Medhi** ([LinkedIn](https://www.linkedin.com/in/roneemedhi))
+
+- **Frontend:** React, TypeScript, Tailwind CSS, Vite
+- **Architecture:** Rapid AI-native 0→1 prototype built by **Ronee Medhi**
