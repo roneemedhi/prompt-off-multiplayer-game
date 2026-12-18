@@ -2,7 +2,7 @@
 
 > Real-time multiplayer party game where players compete with creative AI prompts.
 
-🚀 **Live Interactive Demo:** [Launch App](https://multiplayer-game-ed4h.bolt.host)  
+🚀 **Live Interactive Demo:** [Launch App](https://promptoff.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ---
