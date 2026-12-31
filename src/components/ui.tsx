@@ -1,3 +1,8 @@
+// Numeric inputs are limited to 0 to 1,000,000 unless a tighter range is stated.
+export function clampNumber(value: number, min = 0, max = 1000000): number {
+  const n = Number(value);
+  return Math.min(max, Math.max(min, Number.isFinite(n) ? n : min));
+}
 import { useEffect, useRef, useState } from 'react';
 import { Sparkles } from 'lucide-react';
 
@@ -89,7 +94,7 @@ export function NeonSlider({
         max={100}
         value={value}
         disabled={disabled}
-        onChange={(e) => onChange(Number(e.target.value))}
+        onChange={(e) => onChange(clampNumber(Number(e.target.value), 0, 100))}
         className="w-full cursor-pointer appearance-none rounded-full bg-black/40"
         style={{
           height: 12,
