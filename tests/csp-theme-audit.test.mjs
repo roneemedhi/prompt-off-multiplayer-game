@@ -1,0 +1,18 @@
+import assert from "node:assert";
+import { readFileSync, existsSync } from "node:fs";
+const html=readFileSync("index.html","utf8");
+assert.ok(html.includes('<script src="/theme.js"></script>'),"external pre-paint theme");
+assert.ok(!/<script(?![^>]*\bsrc=)[^>]*>/.test(html),"no inline script");
+assert.ok(existsSync("public/theme.js")&&existsSync("public/_headers"));
+const headers=readFileSync("public/_headers","utf8");
+assert.ok(headers.includes("script-src 'self'"));
+assert.ok(!/script-src[^;]*unsafe-inline/.test(headers));
+const css=readFileSync("src/index.css","utf8");
+assert.ok(!/fonts\.googleapis|@import\s+url\(\s*['"]?https:/.test(css),"no font CDN");
+assert.ok(css.includes('data-theme="light"'),"real light theme");
+const app=readFileSync("src/App.tsx","utf8");
+assert.ok(!app.includes("ADMIN99"),"no hardcoded admin trigger");
+assert.ok(app.includes("aria-pressed"),"theme toggle aria");
+const ui=readFileSync("src/components/ui.tsx","utf8");
+assert.ok(ui.includes("clampNumber")&&ui.includes("1000000"),"numeric clamp helper");
+console.log("prompt-off csp/theme tests passed");
